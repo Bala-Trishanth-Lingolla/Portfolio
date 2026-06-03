@@ -7,8 +7,8 @@ export const works = [
       "AI powered SSB simulator for training and building officer like qualities.",
     image: "/heroImages/SSBSimulator.png",
     technologies: ["React", "Node.js", "MongoDB"],
-    githubUrl: "#",
-    liveUrl: "#",
+    githubUrl: "https://github.com/Bala-Trishanth-Lingolla/SSB-simulator",
+    liveUrl: "https://ssb-simulator.vercel.app/landing",
   },
 
   {
@@ -19,8 +19,8 @@ export const works = [
       "Task management application to support and organize your workflow.",
     image: "/heroImages/TrelloClone.png",
     technologies: ["React", "Spring Boot", "MongoDB"],
-    githubUrl: "#",
-    liveUrl: "#",
+    githubUrl: "https://github.com/Bala-Trishanth-Lingolla/TrelloClone",
+    liveUrl: "https://trello-clone-woad-iota.vercel.app/",
   },
 
   {
